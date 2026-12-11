@@ -391,7 +391,9 @@
       .lounge-exit p{ margin:0; color:var(--ink-soft); max-width:38em; }
       .lounge-exit .exit-action{ text-align:left; }
       @media (min-width:760px){ .lounge-exit .exit-action{ text-align:center; } }
-      .lounge-exit .exit-action .btn{ white-space:nowrap; }
+      .lounge-exit .exit-btns{ display:flex; flex-wrap:wrap; gap:10px; }
+      @media (min-width:760px){ .lounge-exit .exit-btns{ flex-direction:column; align-items:stretch; } }
+      .lounge-exit .exit-action .btn{ white-space:nowrap; justify-content:center; }
       .lounge-exit .exit-note{ margin-top:10px; font-size:.85rem; color:var(--ink-soft); }
 
       /* ---------- Closing ---------- */
@@ -837,16 +839,19 @@
         <a class="btn btn-solid" href="#gate" style="background:var(--forest);color:#eef6e9;">回到感知之門，再走一圈</a>
       </section>
 
-      <!-- Exit to the VIP lounge -->
-      <section class="lounge-exit" aria-label="前往貴賓休息室">
+      <!-- Exit to the VIP lounge & assembly hall -->
+      <section class="lounge-exit" aria-label="前往貴賓休息室與聚義廳">
         <div>
           <span class="exit-label">花園出口 · 歇腳處</span>
-          <h2>逛累了？回貴賓休息室歇歇腳</h2>
-          <p>漫步告一段落，城堡的貴賓休息室就在出口那頭等你：休息大廳、茶水吧、閱讀角與觀景長廊都備好了，廁所在貴賓室裡面，也可順道洗手整裝。坐下來喝杯茶、歇歇腿，再回聚義廳，或隨時回花園繼續散步。</p>
+          <h2>逛累了？回貴賓休息室歇歇腳，或回聚義廳</h2>
+          <p>漫步告一段落，出口這頭有兩條路：想歇腳，就去城堡的貴賓休息室——休息大廳、茶水吧、閱讀角與觀景長廊都備好了，廁所在貴賓室裡面，也可順道洗手整裝；想回廳裡聚聚，就直接回聚義廳。坐下來喝杯茶、歇歇腿，或回廳繼續議事，兩條路都找得到。</p>
         </div>
         <div class="exit-action">
-          <a class="btn btn-solid" href="https://jetbomb2012.github.io/restroom/" style="background:var(--forest);color:#eef6e9;">前往貴賓休息室 →</a>
-          <p class="exit-note">與貴賓室的花園入口互相呼應 · 來回都找得到路</p>
+          <div class="exit-btns">
+            <a class="btn btn-solid" href="https://jetbomb2012.github.io/restroom/" style="background:var(--forest);color:#eef6e9;">前往貴賓休息室 →</a>
+            <a class="btn" href="https://meetroom.28825252.xyz/" style="background:var(--gold-soft);color:var(--ink);border-color:var(--gold);">回聚義廳 →</a>
+          </div>
+          <p class="exit-note">貴賓休息室與聚義廳都在出口這頭 · 兩條路都找得到</p>
         </div>
       </section>
     </main>
@@ -854,7 +859,7 @@
     <footer>
       城堡中的秘密花園 · 一座可以漫步的 AGI 花園 — 感知 · 學習 · 推理 · 記憶 · 創造 · 整合<br />
       三座花園 · 三組 AGI-CODE 集齊，即開啟古堡花園彩蛋。<br />
-      逛完花園，<a href="https://jetbomb2012.github.io/restroom/" style="font-weight:700;text-underline-offset:3px;">回貴賓休息室</a>歇腳、如廁。<br />
+      逛完花園，<a href="https://jetbomb2012.github.io/restroom/" style="font-weight:700;text-underline-offset:3px;">回貴賓休息室</a>歇腳、如廁，或<a href="https://meetroom.28825252.xyz/" style="font-weight:700;text-underline-offset:3px;">回聚義廳</a>。<br />
       園內插畫為水彩風格創作，花的季節由你的想像決定。
     </footer>
 
